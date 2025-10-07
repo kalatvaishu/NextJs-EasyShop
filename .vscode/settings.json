@@ -1,5 +1,11 @@
 {
-  "files.associations": {
-    "*.js": "javascriptreact"
+  "emmet.includeLanguages": {
+    "javascript": "html",
+    "javascriptreact": "html",
+    "typescriptreact": "html"
+  },
+  "emmet.syntaxProfiles": {
+    "javascript": "jsx",
+    "typescript": "jsx"
   }
 }
